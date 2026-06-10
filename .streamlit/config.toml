@@ -1,0 +1,34 @@
+# Streamlit native theming.
+# This configures the BASE palette Streamlit uses for all of its
+# components (buttons, sliders, inputs, etc.).
+# Anything more specific lives in src/styles.py as custom CSS.
+
+[theme]
+# Accent color (primary buttons, focus rings, etc.)
+primaryColor = "#0F172A"
+
+# Main app background
+backgroundColor = "#FFFFFF"
+
+# Secondary background (default sidebar, containers)
+secondaryBackgroundColor = "#F8FAFC"
+
+# Main text color
+textColor = "#111827"
+
+# Base typography
+font = "sans serif"
+
+[client]
+# Hide the hamburger menu in the corner — cleaner in production
+toolbarMode = "minimal"
+
+[server]
+# Auto-reload when a file changes (dev convenience)
+runOnSave = true
+# Run headless when launched programmatically (e.g. inside Docker)
+headless = true
+# NOTE: XSRF/CORS protection is left ON (Streamlit defaults).
+# If you hit "page goes blank on localhost", launch with:
+#   streamlit run app.py --server.enableXsrfProtection=false --server.enableCORS=false
+# Do NOT bake those flags in here — they make any public deploy unsafe.
